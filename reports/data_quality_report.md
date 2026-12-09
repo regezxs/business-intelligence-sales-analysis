@@ -54,3 +54,21 @@ Avaliar a qualidade dos dados importados no MySQL antes da construção dos indi
 Os resultados foram obtidos nas consultas executadas no ambiente local e registrados a partir das capturas de tela. Os testes não representam uma auditoria completa. A causa dos pedidos sem itens ainda não foi determinada. Nenhum registro original foi excluído ou corrigido nesta etapa.
 
 Próxima etapa: investigar pedidos sem itens por status e desenvolver consultas de desempenho comercial e KPIs.
+
+## Investigação complementar — Pedidos sem itens
+
+Dos 775 pedidos sem itens identificados na base:
+
+- 603 estão indisponíveis;
+- 164 estão cancelados;
+- 5 estão criados;
+- 2 estão faturados;
+- 1 está enviado.
+
+A análise demonstrou que 98,97% dos pedidos sem itens estão associados aos status de indisponibilidade e cancelamento.
+
+Nenhum pedido com status de entregue apresentou ausência de itens.
+
+**Decisão analítica:** preservar todos os registros originais, utilizar pedidos entregues nos indicadores de vendas concluídas e investigar separadamente os demais status.
+
+A distribuição dos status indica uma associação, mas não comprova a causa da ausência dos itens.
