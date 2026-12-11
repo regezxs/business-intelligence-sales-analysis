@@ -1,24 +1,45 @@
-# Dados brutos e tratados: não enviar bases grandes ou dados de trabalho
+# ==========================================
+# BUSINESS INTELLIGENCE | SALES ANALYTICS
+# ==========================================
+
+# Dados brutos e tratados
 data/raw/*
 data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+
+# Credenciais e variáveis de ambiente
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
 
 # Python
 __pycache__/
 *.py[cod]
 .venv/
 venv/
-.env
+env/
 .ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# VS Code (preferências locais)
+# Logs
+*.log
+logs/
+
+# VS Code
 .vscode/
 
-# Power BI - arquivos temporários/backup
+# Power BI - arquivos temporários
 *.tmp
 *.bak
 ~$*.pbix
+*.pbit.tmp
 
 # Sistema operacional
 .DS_Store
